@@ -297,6 +297,20 @@ h1 {
 .step h3 { font-size: 20px; margin-bottom: 8px; }
 .step p { color: var(--text-mute); font-size: 14px; }
 
+/* ───── Screenshots ───── */
+.screenshots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.screenshots img {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+  display: block;
+}
+
 /* ───── FAQ ───── */
 .faq-wrap { max-width: 720px; }
 .faq { display: flex; flex-direction: column; gap: 12px; }
@@ -397,6 +411,7 @@ h1 {
   .section-title { font-size: 28px; }
   .features { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr; gap: 16px; }
+  .screenshots { grid-template-columns: 1fr; }
   .final-cta h2 { font-size: 28px; }
   .footer-grid { grid-template-columns: 1fr; gap: 24px; }
   .nav { padding: 14px 20px; }
