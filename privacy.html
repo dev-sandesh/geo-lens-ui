@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — GEO Lens</title>
+<meta name="description" content="Privacy policy for the GEO Lens Chrome extension.">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .legal {
+    max-width: 720px;
+    padding: 70px 24px 90px;
+  }
+  .legal h1 {
+    font-size: 40px;
+    margin-bottom: 8px;
+    letter-spacing: -1px;
+  }
+  .legal .updated {
+    color: var(--text-dim);
+    font-size: 14px;
+    margin-bottom: 40px;
+  }
+  .legal p {
+    color: var(--text-mute);
+    font-size: 16px;
+    line-height: 1.75;
+    margin-bottom: 22px;
+  }
+  .legal strong { color: var(--text); font-weight: 600; }
+  .legal a { color: var(--accent); text-decoration: none; }
+  .legal a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <a href="/" class="brand">
+    <img src="assets/icon.png" alt="GEO Lens" class="brand-logo">
+    <span>GEO Lens</span>
+  </a>
+  <a class="btn btn-primary btn-sm" href="https://github.com/dev-sandesh/geo-lens-extension" target="_blank" rel="noopener">
+    GitHub
+  </a>
+</header>
+
+<main class="container legal">
+  <h1>Privacy Policy</h1>
+  <div class="updated">Last updated: December 17, 2026</div>
+
+  <p><strong>GEO Lens</strong> runs 100% locally inside your browser. It does not collect, store, sell, or transmit your browsing history, personal information, cookies, or usage analytics to any external developer server.</p>
+
+  <p>When you click the <strong>GEO Lens</strong> icon on a webpage, the extension inspects the active tab's DOM locally and performs unauthenticated (<code>credentials: 'omit'</code>) HTTP <code>GET</code> requests directly from your browser to that page's URL, <code>/robots.txt</code>, <code>/llms.txt</code>, and <code>/llms-full.txt</code> solely to calculate the AI &amp; LLM readiness report displayed in the popup.</p>
+
+  <p>All audit scores, extracted Markdown previews, and exported PNG scorecards remain strictly on your device.</p>
+
+  <p>Contact: <a href="mailto:iamsandeshjain@gmail.com">iamsandeshjain@gmail.com</a></p>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="brand brand-footer">
+        <img src="assets/icon.png" alt="" class="brand-logo">
+        <span>GEO Lens</span>
+      </div>
+      <p class="footer-tag">AI &amp; LLM Readiness Inspector for any webpage. Free, private, open source.</p>
+    </div>
+    <div class="footer-links">
+      <a href="/privacy">Privacy</a>
+      <a href="https://github.com/dev-sandesh/geo-lens-extension" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:iamsandeshjain@gmail.com">Contact</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 GEO Lens · Built by Sandesh Jain</span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GEO Lens — See how ChatGPT, Claude &amp; Perplexity read your site</title>
+<meta name="description" content="Free Chrome extension for frontend engineers &amp; SEOs: SSR vs JS diff, AI bot rules, llms.txt, JSON-LD schema, and clean LLM markdown.">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ───── Header ───── -->
+<header class="nav">
+  <a href="/" class="brand">
+    <img src="assets/icon.png" alt="GEO Lens" class="brand-logo">
+    <span>GEO Lens</span>
+  </a>
+  <div class="nav-actions">
+    <a class="nav-link" href="https://github.com/dev-sandesh/geo-lens-extension" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn btn-primary btn-sm" href="https://github.com/dev-sandesh/geo-lens-extension/releases" target="_blank" rel="noopener">
+      Get Extension
+    </a>
+  </div>
+</header>
+
+<!-- ───── Hero ───── -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <div class="tag">⚡ Free · Open Source · 100% Local in Chrome</div>
+      <h1>See what <span class="accent">AI crawlers</span> actually read.</h1>
+      <p class="lead">Chrome DevTools only shows your page after React hydrates. GEO Lens audits SSR vs. client JS, AI bot rules, <code>/llms.txt</code>, and JSON-LD schema in one click.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg" href="https://github.com/dev-sandesh/geo-lens-extension" target="_blank" rel="noopener">
+          View on GitHub — Free
+        </a>
+        <span class="cta-meta">Manifest V3 · Zero tracking · No backend</span>
+      </div>
+    </div>
+
+    <!-- Interactive / crisp product UI preview -->
+    <div class="hero-image">
+      <div class="mock-window" aria-label="GEO Lens extension preview">
+        <div class="mock-head">
+          <div class="mock-brand">
+            <img src="assets/icon.png" alt="" class="mock-icon">
+            <div>
+              <div class="mock-title">GEO Lens</div>
+              <div class="mock-url">example.com/docs/ssr-guide</div>
+            </div>
+          </div>
+          <span class="mock-pill green">Grade A+</span>
+        </div>
+
+        <div class="mock-tabs">
+          <span class="active">Overview</span>
+          <span>Bots &amp; llms.txt</span>
+          <span>SSR &amp; Schema</span>
+          <span>LLM View</span>
+        </div>
+
+        <div class="mock-score-card">
+          <div class="mock-ring">
+            <span class="mock-num">94</span>
+            <span class="mock-sub">/ 100</span>
+          </div>
+          <div>
+            <div class="mock-verdict">Strong AI &amp; GEO Readiness</div>
+            <p class="mock-desc">98% of visible words are server-rendered in raw HTML.</p>
+            <div class="mock-pills">
+              <span class="mock-pill green">SSR 98%</span>
+              <span class="mock-pill green">llms.txt ✓</span>
+              <span class="mock-pill green">2 Schemas</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mock-bars">
+          <div class="mock-bar-row">
+            <div class="mock-bar-top"><span>SSR Content Coverage</span><span>29/30</span></div>
+            <div class="mock-track"><div class="mock-fill" style="width:97%"></div></div>
+          </div>
+          <div class="mock-bar-row">
+            <div class="mock-bar-top"><span>AI Bot Access (robots.txt)</span><span>20/20</span></div>
+            <div class="mock-track"><div class="mock-fill" style="width:100%"></div></div>
+          </div>
+          <div class="mock-bar-row">
+            <div class="mock-bar-top"><span>llms.txt &amp; Discovery</span><span>14/15</span></div>
+            <div class="mock-track"><div class="mock-fill" style="width:93%"></div></div>
+          </div>
+          <div class="mock-bar-row">
+            <div class="mock-bar-top"><span>Structured Data &amp; HTML</span><span>18/20</span></div>
+            <div class="mock-track"><div class="mock-fill" style="width:90%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───── Features ───── -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Everything DevTools doesn't show you</h2>
+    <p class="section-sub">Six focused checks built for Generative Engine Optimization (GEO).</p>
+
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">⚡</div>
+        <h3>SSR vs. Hydrated DOM Diff</h3>
+        <p>Fetches raw unauthenticated HTML (without JS execution) and compares word count, headings, and text coverage against the live DOM.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🤖</div>
+        <h3>AI Bot Rules Matrix</h3>
+        <p>Evaluates <code>robots.txt</code> rules for the exact current path across OAI-SearchBot, ChatGPT-User, GPTBot, ClaudeBot, PerplexityBot, and Google-Extended.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📄</div>
+        <h3>llms.txt Discovery &amp; Generator</h3>
+        <p>Checks <code>/llms.txt</code> and <code>/llms-full.txt</code>, catches SPA HTML soft-404s, or generates a starter <code>llms.txt</code> in one click.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🧩</div>
+        <h3>JSON-LD &amp; Semantic HTML</h3>
+        <p>Parses <code>application/ld+json</code> (<code>@graph</code> aware), checks <code>&lt;main&gt;</code>/<code>&lt;article&gt;</code> landmarks, H1 count, heading skips, and Open Graph tags.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📝</div>
+        <h3>Clean LLM Markdown View</h3>
+        <p>Extracts primary page content into clean Markdown with word and estimated token counts so you see what RAG pipelines ingest.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📊</div>
+        <h3>PNG Scorecard &amp; MD Export</h3>
+        <p>Export a crisp 1080×600 PNG audit card or copy a full Markdown audit report to share with your team or on LinkedIn.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───── How it works ───── -->
+<section class="section section-dark">
+  <div class="container">
+    <h2 class="section-title">How it works</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h3>Open any webpage</h3>
+        <p>Docs, marketing pages, Next.js apps, blogs, or product pages on any <code>https://</code> site.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h3>Click GEO Lens</h3>
+        <p>Runs raw HTML, <code>robots.txt</code>, <code>llms.txt</code>, and live DOM checks locally inside your browser in under a second.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h3>Fix &amp; export</h3>
+        <p>Follow prioritized HIGH/MEDIUM/LOW recommendations, copy starter <code>llms.txt</code>, or download a PNG scorecard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───── FAQ ───── -->
+<section class="section">
+  <div class="container faq-wrap">
+    <h2 class="section-title">FAQ</h2>
+    <div class="faq">
+      <details>
+        <summary>How is this different from Chrome DevTools or Lighthouse?</summary>
+        <p>DevTools and Lighthouse primarily inspect the browser-rendered page after JavaScript hydration. GEO Lens fetches raw unauthenticated HTML side-by-side with the live DOM, tests AI crawler rules per bot, validates <code>/llms.txt</code>, and outputs clean LLM Markdown.</p>
+      </details>
+      <details>
+        <summary>Does it send my browsing data anywhere?</summary>
+        <p>No. GEO Lens has no backend server, no analytics, and no accounts. All fetches happen directly from your browser to the site you are inspecting.</p>
+      </details>
+      <details>
+        <summary>Is it completely free and open source?</summary>
+        <p>Yes — 100% free with no API keys or quotas, and the full source code is open on <a href="https://github.com/dev-sandesh/geo-lens-extension" target="_blank" rel="noopener">GitHub</a>.</p>
+      </details>
+      <details>
+        <summary>Which AI crawlers does it check?</summary>
+        <p><code>OAI-SearchBot</code>, <code>ChatGPT-User</code>, <code>GPTBot</code>, <code>ClaudeBot</code>, <code>anthropic-ai</code>, <code>PerplexityBot</code>, <code>Google-Extended</code>, and <code>CCBot</code>, plus meta robots and <code>X-Robots-Tag</code> headers.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ───── Final CTA ───── -->
+<section class="section section-dark">
+  <div class="container final-cta">
+    <h2>Make your site effortless for LLMs to cite.</h2>
+    <p>Install GEO Lens free or inspect the source code on GitHub.</p>
+    <a class="btn btn-primary btn-lg" href="https://github.com/dev-sandesh/geo-lens-extension" target="_blank" rel="noopener">
+      Get GEO Lens — Free
+    </a>
+  </div>
+</section>
+
+<!-- ───── Footer ───── -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <div class="brand brand-footer">
+        <img src="assets/icon.png" alt="" class="brand-logo">
+        <span>GEO Lens</span>
+      </div>
+      <p class="footer-tag">AI &amp; LLM Readiness Inspector for any webpage. Free, private, open source.</p>
+    </div>
+    <div class="footer-links">
+      <a href="/privacy">Privacy</a>
+      <a href="https://github.com/dev-sandesh/geo-lens-extension" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:iamsandeshjain@gmail.com">Contact</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 GEO Lens · Built by <a href="https://www.linkedin.com/in/iamsandeshjain/" target="_blank" rel="noopener">Sandesh Jain</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
